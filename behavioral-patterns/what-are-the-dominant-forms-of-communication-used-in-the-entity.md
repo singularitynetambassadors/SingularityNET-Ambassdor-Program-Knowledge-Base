@@ -21,6 +21,8 @@ In the Ambassador Program, communication is structured to ensure clarity, effici
 
 - [FEEDBACK FORM](https://docs.google.com/forms/d/e/1FAIpQLSdedWLANsYUK40Mm8UTxq-uTd4QeVAeAi5Pebg2YUh5ltl7NQ/viewform) - Anonymous Feedback form for the Ambassador Program
 
+- [Governance WG / Open Governance Calls (rolling agenda)](https://docs.google.com/document/d/1t39dwlwLYYB_1z_5szq1rnOH7mVTHe8Tmwv0R6ELOyE/edit#heading=h.79qe4tnhn88) - This draft document defines the established responsibilities and selection criteria for Workgroup and Guild Leads within the SingularityNET Ambassador Program. It formalizes existing practices such as coordination, reporting, community engagement, and fund management, serving as an observational summary rather than a proposal.
+
 - [Governance Workgroup Onboarding Guide - Google Doc](https://docs.google.com/document/d/1x5pBvlbA6KG5ereLQdfqpQaHUoXBoncH8ploXoB5U1s/edit?usp=sharing) - This is outdated document that describes what is Governance Workgroup
 
 - [How to create Cardano Wallet Address using Eternl - Andamio Lesson](https://instance-dework-pbl.vercel.app/course/module/101/1011) - We build trust with people by educating them
@@ -45,5 +47,15 @@ In the Ambassador Program, communication is structured to ensure clarity, effici
 
 - [Twitter Threads](https://twitter.com/SNET_Ambassador/status/1710371182426419455) - Twitter link to SingularityNET Ambassador Program thread
 
+- [WG Syncing call, rolling agenda](https://docs.google.com/document/d/1Mdxr2DT9LOi_-7ZS7oIC69ilY67oGqReVhvOuNwUgYQ/edit#heading=h.79qe4tnhn88) - This document is a rolling agenda and meeting log for the SingularityNET Governance Workgroup�s open governance calls.�It serves as both a coordination tool and a historical record of governance deliberations within the Ambassador Program.
+
+- [WG/Guild Leads DRAFT - Google Doc](https://docs.google.com/document/d/1DZK75HYvGKdhdj7TwO1EfPXrSwKfY7VVreeECToDh78/edit) - This document is a rolling agenda and discussion tracker for the SingularityNET Ambassadors Workgroup Sync Calls. It lists ongoing and completed discussion topics shared across different workgroups, helping coordinate cross-group collaboration, address recurring issues like budgeting, onboarding, participation, and communication, and record progress on collective decisions within the Ambassador Program.
+
 - [Writers WG Process Map - Miro](https://miro.com/app/board/uXjVM7ZVTSo=/?moveToWidget=3458764558093077545&amp;cot=10) - Visual Map about writer's process to deliver articles
+
+- [Decentralization Blueprint - PDF](https://singularitynet.io/wp-content/uploads/2024/10/Blueprint-for-Decentralization.pdf) - Build a �Blueprint� of areas of work and activities that
+can be taken by SingularityNET to enhance the state of decentralization across the
+network
+
+- [Budget Retrospective 2025 - Miro Board](https://miro.com/app/board/uXjVLtid06I=/) - Collectiong of Retropsective notes and Theory of Change excercise
 
