@@ -61,9 +61,13 @@ The participants can expect the Ambassador Program to provide:
 
 - [FEEDBACK FORM](https://docs.google.com/forms/d/e/1FAIpQLSdedWLANsYUK40Mm8UTxq-uTd4QeVAeAi5Pebg2YUh5ltl7NQ/viewform) - Anonymous Feedback form for the Ambassador Program
 
+- [Governance WG / Open Governance Calls (rolling agenda)](https://docs.google.com/document/d/1t39dwlwLYYB_1z_5szq1rnOH7mVTHe8Tmwv0R6ELOyE/edit#heading=h.79qe4tnhn88) - This draft document defines the established responsibilities and selection criteria for Workgroup and Guild Leads within the SingularityNET Ambassador Program. It formalizes existing practices such as coordination, reporting, community engagement, and fund management, serving as an observational summary rather than a proposal.
+
 - [Governance Workgroup Onboarding Guide - Google Doc](https://docs.google.com/document/d/1x5pBvlbA6KG5ereLQdfqpQaHUoXBoncH8ploXoB5U1s/edit?usp=sharing) - This is outdated document that describes what is Governance Workgroup
 
 - [How to create Cardano Wallet Address using Eternl - Andamio Lesson](https://instance-dework-pbl.vercel.app/course/module/101/1011) - We build trust with people by educating them
+
+- [How to transcribe an interview Training - YouTube Video](https://www.youtube.com/watch?v=BfpGATUVIiM) - Provides an overview of transcription workflows, recommended software, and quality assurance tips
 
 - [Ideas for new approaches to budget decisions - Google Doc](https://docs.google.com/document/d/16jr_Yoq-d_WZWRMNcBFy-GkSNWFbm-VD2J14b69v520/edit?tab=t.0) - List of ideas to improve Ambassador Program Governance an Treasury management
 
@@ -93,6 +97,8 @@ The participants can expect the Ambassador Program to provide:
 
 - [Video Workgroup - GitBook Website](https://snet-ambassadors.gitbook.io/home/workgroups/video-workgroup) - Section in Snet Ambassador Gitbook that explains how the workgroup works
 
+- [WG/Guild Leads DRAFT - Google Doc](https://docs.google.com/document/d/1DZK75HYvGKdhdj7TwO1EfPXrSwKfY7VVreeECToDh78/edit) - This document is a rolling agenda and discussion tracker for the SingularityNET Ambassadors Workgroup Sync Calls. It lists ongoing and completed discussion topics shared across different workgroups, helping coordinate cross-group collaboration, address recurring issues like budgeting, onboarding, participation, and communication, and record progress on collective decisions within the Ambassador Program.
+
 - [Writers Workgroup Governance - Google Doc](https://docs.google.com/document/d/16RnoVQz5fjot2RXsDcYkadW4KHThTtszT8QmjcBLX5w/edit#heading=h.yhgj8y4ky0zc) - Talks about WG membership, roles, projects, collaborations etc
 
 - [The Onboarding Treasury Session.](https://www.youtube.com/watch?v=Um7Zv5F9TyA%5C) - A summary video on how the treasury system works in the program
@@ -102,4 +108,10 @@ The participants can expect the Ambassador Program to provide:
 - [Governance WG Facilitation Rota - Q3 2025 - Google Spreadsheet](https://docs.google.com/spreadsheets/d/1iW2KbVOSbMurQo0zczWcb7Z8FIvVFc4zJLQH28reYgE) - A scheduling document listing the facilitators, topics, and session types (Gov WG or Open Gov) for each meeting in Q3 2025. It covers planning for discussions on budget processes, workgroup task categorization, reserves management, sentiment survey analysis, funding proposals, and other governance-related decisions. This rota helps ensure balanced facilitation, topic coverage, and continuity in governance discussions.
 
 - [WG budget minimums, Q3 2025 budget caps, sentiment survey rankings - Google Doc](https://docs.google.com/spreadsheets/d/17a0CssxFOtK_Pd4Q-wMtBfMGJfVVtJlwjCTbbFmUBCE) - Tables and information to change each group budget limits in Ambassador Program
+
+- [Decentralization Blueprint - PDF](https://singularitynet.io/wp-content/uploads/2024/10/Blueprint-for-Decentralization.pdf) - Build a �Blueprint� of areas of work and activities that
+can be taken by SingularityNET to enhance the state of decentralization across the
+network
+
+- [Budget Retrospective 2025 - Miro Board](https://miro.com/app/board/uXjVLtid06I=/) - Collectiong of Retropsective notes and Theory of Change excercise
 

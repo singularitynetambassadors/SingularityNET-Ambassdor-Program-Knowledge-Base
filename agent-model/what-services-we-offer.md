@@ -32,3 +32,14 @@ Our services rapidly change due the consistently changing environment. There are
 - [Twitter Threads](https://twitter.com/SNET_Ambassador/status/1710371182426419455) - Twitter link to SingularityNET Ambassador Program thread
 
 - [Video Workgroup - GitBook Website](https://snet-ambassadors.gitbook.io/home/workgroups/video-workgroup) - Section in Snet Ambassador Gitbook that explains how the workgroup works
+
+- [Decentralization Blueprint - PDF](https://singularitynet.io/wp-content/uploads/2024/10/Blueprint-for-Decentralization.pdf) - Build a �Blueprint� of areas of work and activities that
+can be taken by SingularityNET to enhance the state of decentralization across the
+network
+
+- [Q4 2025 temporary fundraising WG: final report - Google Doc](https://docs.google.com/document/d/1Zgrnet-ZzRUIcm5RFJvb-xO7Nrr4BeOnlJkdvnNFrrE) - How could the Ambassador Program find external funding and what members think about it
+
+- [Budget Retrospective 2025 - Miro Board](https://miro.com/app/board/uXjVLtid06I=/) - Collectiong of Retropsective notes and Theory of Change excercise
+
+- [Scavenger Hunt Report](https://docs.google.com/document/d/1dc4A_MexYh2OdhSjlOyqXayIAHEpJzFoi3vj8iLgeEU) - Report about experimenting engagement or competition type event
+
